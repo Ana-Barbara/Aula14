@@ -1,0 +1,20 @@
+
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: linear-gradient(to right, #FF7F50, #FF4C4C);
+  color: #fff;
+}
+#root {
+  text-align: center;
+  padding: 2rem;
+}
+.card {
+  background: #fff;
+  color: #333;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  max-width: 500px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
